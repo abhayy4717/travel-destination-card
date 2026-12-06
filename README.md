@@ -6,11 +6,11 @@ I created this project as part of my journey into frontend web development to pr
 
 ## 🚀 Demo
 
-[View Live Project](YOUR_GITHUB_PAGES_LINK)
+[View Live Project](https://abhayy4717.github.io/travel-destination-card/)
 
 ## 📸 Preview
 
-![Travel Destination Card](abhay.jpg)
+![Travel Destination Card](preview.png)
 
 ## ✨ Features
 
@@ -43,7 +43,7 @@ travel-destination-card/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/abhayy4717/travel-destination-card.git
    ```
 
 2. Open the project folder.
