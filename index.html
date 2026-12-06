@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            min-height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            margin-top: 100px;
+        }
+        .card{
+            border: 1px solid rgb(155, 154, 154);
+            border-radius: 12px;
+            width: 280px;
+            background-color: rgba(151, 196, 161, 0.164);
+            padding: 12px;
+            box-shadow: 12px 12px 12px rgba(118, 184, 124, 0.603);
+            transition: 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+        .card:hover{
+            transform: translateY(-8px);
+            box-shadow: 0px 8px 15px rgba(20, 112, 40, 0.788);
+        }
+        .card img{
+            width: 100%;
+            height: 190px;
+            object-fit: cover; 
+            border-radius: 12px;
+            /* objfit for to fix img distortion */
+            display: block;
+        }
+        .tags{
+            display: flex;
+            gap: 8px;
+            margin-top: 10px; ;
+        }
+        .tags span{
+            border: 0.1px solid rgb(219, 219, 219);
+            padding: 8px 12px;
+            border-radius: 15px;
+            background-color: rgba(128, 128, 128, 0.281);
+            font-size: 13px;
+            color: #000000;
+        }
+        h2{
+            font-size: 27px;
+            color: #333;
+            margin: 15px 2px 8px; 
+            
+        }
+        p{
+            font-size: 15px;
+            color: rgb(48, 42, 42);
+            margin-top: 15px;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        button{
+            display: block;
+            margin: 0 auto;
+            padding: 8px 18px;
+            background: rgba(151, 221, 148, 0.815);
+            color: rgb(0, 0, 0);
+            font-size: 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover{
+            background-color: #63d42ee7;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="abhay.jpg" alt="scenery">
+        <div class="content">
+            <div class="tags">
+                <span>Nature</span>
+                <span>Vibes</span>
+            </div>
+            <h2>Me in Darjeeling</h2>
+            <p>Surrounded by emerald tea gardens and drifting mountain mist, my journey through Darjeeling feels like stepping into a serene dream.</p>
+            <button>READ ME</button>
+        </div>
+    </div>
+</body>
+</html>
